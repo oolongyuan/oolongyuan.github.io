@@ -82,7 +82,7 @@ subtitle: 50屆 初階班
 
 | **日期** | **視頻** | **作業** / **筆記** |
 | :------: | :------: | :-----------------: |
-| 2026.07.02 | | |
+| 2026.07.02 | [11_video][v11]{target="_blank"} | 11_works(./11_homework/) </br> 11_notes(./11_notes/) |
 
 ## 50初階12
 
@@ -111,4 +111,7 @@ subtitle: 50屆 初階班
 [v09]: https://iframe.mediadelivery.net/embed/431082/f27e9804-11f0-4a54-a5ad-17f757f3b270?autoplay=false
 
 [v10]: https://iframe.mediadelivery.net/embed/431082/3608e5c4-3634-4862-b1c4-9e37b1695256?autoplay=false
+
+[v11]: https://iframe.mediadelivery.net/embed/431082/874485c6-dd8f-40fc-ab55-0681e19b1de5?autoplay=false
+
 
