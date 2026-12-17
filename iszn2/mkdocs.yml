@@ -1,0 +1,72 @@
+site_name: 紫微斗數 50初階 課程筆記與作業
+site_description: 紫微斗數 50初階完整九堂課之隨堂筆記與課後作業解答彙整
+site_author: Gemini Notebook
+
+theme:
+  name: material
+  language: zh-TW
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/brightness-7
+        name: 切換至暗色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/brightness-4
+        name: 切換至明亮模式
+  features:
+    - navigation.expand
+    - navigation.tabs
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - attr_list
+  - md_in_html
+
+nav:
+  - 首頁: index.md
+  - 第一堂：紫微基礎與十二宮:
+      - 隨堂筆記: lessons/01_notes.md
+      - 課後作業與解答: lessons/01_homework.md
+  - 第二堂：運限、紫微、天府與吉星:
+      - 隨堂筆記: lessons/02_notes.md
+      - 課後作業與解答: lessons/02_homework.md
+  - 第三堂：干支屬性、殺破狼與武曲:
+      - 隨堂筆記: lessons/03_notes.md
+      - 課後作業與解答: lessons/03_homework.md
+  - 第四堂：四化、祿羊陀與雙星組合:
+      - 隨堂筆記: lessons/04_notes.md
+      - 課後作業與解答: lessons/04_homework.md
+  - 第五堂：小限、日月與運限轉換:
+      - 隨堂筆記: lessons/05_notes.md
+      - 課後作業與解答: lessons/05_homework.md
+  - 第六堂：斗君流月、天機與天梁:
+      - 隨堂筆記: lessons/06_notes.md
+      - 課後作業與解答: lessons/06_homework.md
+  - 第七堂：鸞喜、天同、巨門驅暗:
+      - 隨堂筆記: lessons/07_notes.md
+      - 課後作業與解答: lessons/07_homework.md
+  - 第八堂：雙胞胎命盤、天相與廉貞:
+      - 隨堂筆記: lessons/08_notes.md
+      - 課後作業與解答: lessons/08_homework.md
+  - 第九堂：四化連動、殺破狼進階:
+      - 隨堂筆記: lessons/09_notes.md
+      - 課後作業與解答: lessons/09_homework.md
